@@ -1,0 +1,14 @@
+{
+  "name": "com.unitymcp.editor",
+  "version": "0.1.0",
+  "displayName": "Unity MCP",
+  "description": "Servidor MCP embebido en el Editor de Unity. Expone la escena, la jerarquía, los assets, la consola y el control del Editor a Claude a través de WebSocket.",
+  "unity": "2021.3",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  },
+  "keywords": ["mcp", "claude", "ai", "editor", "automation"],
+  "author": {
+    "name": "Unity MCP"
+  }
+}
